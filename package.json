@@ -1,0 +1,19 @@
+{
+  "name": "kx-click",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A simple example library built by tsdown",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.42",
+    "tsdown": "^0.21.7",
+    "typescript": "^6.0.2"
+  }
+}

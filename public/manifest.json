@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest",
+  "manifest_version": 3,
+  "name": "kx壁纸",
+  "description": "kx壁纸",
+  "version": "0.0.1",
+  "action": {},
+  "homepage_url": "https://github.com/kongxiangyiren/kx-click",
+  "icons": {
+    "512": "512x.png"
+  },
+  "background": {
+    "service_worker": "index.umd.js"
+  },
+  "permissions": ["contextMenus"]
+}
